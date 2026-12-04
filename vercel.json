@@ -20,16 +20,5 @@
    "destination": "https://drive.google.com/file/d/17q9FMHsovo07PHkFRC0i9JcqHKDPtzIh/view",
    "permanent": false
   }
- ],
- "headers": [
-  {
-   "source": "/tmp/(.*)",
-   "headers": [
-    {
-     "key": "Access-Control-Allow-Origin",
-     "value": "*"
-    }
-   ]
-  }
  ]
 }
